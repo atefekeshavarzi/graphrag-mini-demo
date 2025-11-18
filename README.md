@@ -13,6 +13,7 @@ This project is intentionally compact and easy to understand — ideal for expla
 
 graphrag_demo/
 ├── data/                        # Optional folder for larger KGs or text corpora
+
 ├── utils/                       # Helper modules (embeddings, retrieval, graph ops)
 ├── graphrag_demo.py             # Main demonstration script
 ├── requirements.txt
@@ -23,7 +24,9 @@ graphrag_demo/
 Defined directly using Python triples:
 
 ("Iron Man", "created_by", "Stan Lee")
+
 ("Spider-Man", "first_appeared", "1962")
+
 ("Marvel", "publishes", "Iron Man")
 
 # 🎯 Hybrid Fact Retrieval
