@@ -1,0 +1,9 @@
+networkx
+pyvis
+sentence-transformers
+transformers
+torch
+tqdm
+numpy
+scipy
+faiss-cpu
