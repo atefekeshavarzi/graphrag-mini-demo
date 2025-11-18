@@ -12,11 +12,15 @@ This project is intentionally compact and easy to understand — ideal for expla
 ## Project Structure
 
 graphrag_demo/
+
 ├── data/                        # Optional folder for larger KGs or text corpora
 
 ├── utils/                       # Helper modules (embeddings, retrieval, graph ops)
+
 ├── graphrag_demo.py             # Main demonstration script
+
 ├── requirements.txt
+
 └── README.md
 
 # ✨ Features
